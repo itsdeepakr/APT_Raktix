@@ -1,0 +1,101 @@
+# ─── Flutter / Dart ───────────────────────────────
+*.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# ─── IDE ──────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# ─── macOS ────────────────────────────────────────
+.DS_Store
+*.pem
+Thumbs.db
+
+# ─── Firebase ─────────────────────────────────────
+# Keep firebase.json and firestore.rules but ignore generated
+**/firebase_options.dart
+firebase-debug.log
+firebase-debug.*.log
+.firebase/
+firestore-debug.log
+ui-debug.log
+pubspec.lock
+
+# ─── Secrets & Keys ──────────────────────────────
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+.env
+.env.*
+*.env
+
+# ─── Android ──────────────────────────────────────
+**/android/.gradle/
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/key.properties
+**/android/**/*.keystore
+**/android/**/*.jks
+
+# ─── iOS ──────────────────────────────────────────
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/DerivedData/
+**/ios/**/Flutter/App.framework/
+**/ios/**/Flutter/Flutter.framework/
+**/ios/**/Flutter/Flutter.podspec
+**/ios/**/Flutter/Generated.xcconfig
+**/ios/**/Flutter/ephemeral/
+**/ios/**/Flutter/flutter_export_environment.sh
+**/ios/**/Pods/
+**/ios/**/Runner/GeneratedPluginRegistrant.*
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+
+# ─── Web ──────────────────────────────────────────
+**/web/.last_build_id
+
+# ─── Linux / Windows ─────────────────────────────
+**/linux/flutter/generated_plugin_registrant.cc
+**/linux/flutter/generated_plugin_registrant.h
+**/linux/flutter/generated_plugins.cmake
+**/windows/flutter/generated_plugin_registrant.cc
+**/windows/flutter/generated_plugin_registrant.h
+**/windows/flutter/generated_plugins.cmake
+
+# ─── Coverage & Tests ────────────────────────────
+coverage/
+test/failures/
+*.lcov
+
+# ─── Build Artifacts ─────────────────────────────
+doc/api/
+*.log
+*.cache
+
+# ─── Razorpay / Payment Secrets ──────────────────
+razorpay_config.json
+
+# ─── Node (if any tooling) ───────────────────────
+node_modules/
